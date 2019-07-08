@@ -204,7 +204,7 @@
 
 - 日志区菜单
 
-  ![updata](https://raw.githubusercontent.com/Sandiagal/DoujinFix/master/screenshots/contextMenu.png)
+  ![contextMenu](https://raw.githubusercontent.com/Sandiagal/DoujinFix/master/screenshots/contextMenu.png)
 
   - 复制：复制日志。
   - 复制目录名：复制处理对象目录名。
